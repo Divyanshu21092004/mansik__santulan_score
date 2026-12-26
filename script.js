@@ -1,4 +1,4 @@
-const API_URL = "/predict";
+const API_URL = "https://mansik-santulan-score-21.onrender.com/predict";
 const $ = id => document.getElementById(id);
 const title = (text, extra = "") => `<div class="title"><span>${text}</span>${extra}</div>`;
 
