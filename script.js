@@ -1,4 +1,4 @@
-const API_URL = "https://mansik-santulan-score-z2wh.onrender.com";
+const API_URL = "http://127.0.0.1:8000/predict";
 const $ = id => document.getElementById(id);
 const title = (text, extra = "") => `<div class="title"><span>${text}</span>${extra}</div>`;
 

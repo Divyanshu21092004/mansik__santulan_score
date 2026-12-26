@@ -44,9 +44,19 @@ class PredictionResponse(BaseModel):
 
 
 
+from fastapi.responses import FileResponse
+
 @app.get('/')
-def greet():
-    return {'Welcome to Sheryians AI School Guys'}
+def home():
+    return FileResponse('index.html')
+
+@app.get('/style.css')
+def style():
+    return FileResponse('style.css')
+
+@app.get('/script.js')
+def script():
+    return FileResponse('script.js')
 
 
 @app.post('/predict', response_model=PredictionResponse) #6.77777
