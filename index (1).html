@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MindBalance | Student Mental Health</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>MindBalance</h1>
+  <p>See how your daily habits relate to your predicted mental health score.</p>
+</header>
+
+<section class="panel day">
+  <h2>Your 24 hours</h2>
+  <div class="bar" id="bar"></div>
+  <div class="legend" id="legend"></div>
+</section>
+
+<div class="layout">
+<form id="form">
+  <section class="panel"><h2>About you</h2><div class="grid" id="about"></div></section>
+  <section class="panel"><h2>Phone and social media</h2><div class="grid" id="phone"></div></section>
+  <section class="panel"><h2>Daily routine</h2><div class="grid" id="routine"></div></section>
+  <button id="btn">Predict my score</button>
+</form>
+
+<aside class="panel result" id="card" aria-live="polite">
+  <h2>Mental health score</h2>
+  <div class="gauge">
+    <svg viewBox="0 0 200 115">
+      <defs><linearGradient id="g"><stop stop-color="#ff8fb1"/><stop offset=".5" stop-color="#ffc86b"/><stop offset="1" stop-color="#83e6b8"/></linearGradient></defs>
+      <path d="M15 105a85 85 0 0 1 170 0" stroke="rgba(255,255,255,.15)"/>
+      <path id="arc" pathLength="100" d="M15 105a85 85 0 0 1 170 0"/>
+    </svg>
+    <div id="score">–</div>
+  </div>
+  <p id="message">Set your details and press “Predict my score”.</p>
+</aside>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
